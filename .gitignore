@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+simple_auth_manager_passwords.json.generated
+debug_*.py
+final_check.py
+recheck_pass.py
+new_pass.json
+check_deps.py
+test_*.py

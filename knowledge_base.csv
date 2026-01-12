@@ -1,0 +1,5 @@
+error_pattern,root_cause,resolution_steps
+"Connection refused to postgres", "Database container is down or starting up", "Check if postgres container is running, wait 2 minutes and retry."
+"dag_run_timeout", "DAG execution took longer than timeout", "Check for slow upstream tasks, consider increasing dag_run_timeout in DAG definition."
+"No such file or directory", "Code trying to access path that doesn't exist in container", "Check mount volumes in docker-compose, ensure file path is correct inside container."
+"ModuleNotFoundError", "Python dependency missing", "Add required package to requirements.txt and rebuild docker image."
